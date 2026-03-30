@@ -1,0 +1,22 @@
+{
+  "name": "thinking-words",
+  "version": "1.0.0",
+  "description": "切换 Claude Code 的思考词组",
+  "type": "module",
+  "main": "index.mjs",
+  "scripts": {
+    "start": "node index.mjs",
+    "test": "echo \"Tests not implemented yet\""
+  },
+  "keywords": [
+    "claude-code",
+    "skill",
+    "spinner",
+    "thinking-words"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
