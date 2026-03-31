@@ -17,30 +17,46 @@
 
 ## 安装
 
-### 1. 安装技能
+### 方式一：手动复制（最简单）
 
 将 `SKILL.md` 复制到 Claude Code 的技能目录：
 
 ```bash
-# 方式一：手动复制
+# 手动复制
 cp thinking-words/SKILL.md ~/.claude/skills/thinking-words/
 
-# 方式二：使用软链接（推荐）
+# 或使用软链接（推荐）
 ln -s $(pwd)/thinking-words ~/.claude/skills/thinking-words
 ```
 
-### 2. （可选）全局安装 CLI
+---
+
+### 方式二：使用 NPX（无需安装）
+
+无需安装，直接使用 npx 运行：
+
+```bash
+# 在任何目录运行（自动下载）
+npx thinking-words@latest wuxia
+npx thinking-words@latest list
+```
+
+---
+
+### 方式三：全局安装 CLI
 
 ```bash
 cd thinking-words
 npm install -g .
 ```
 
-全局安装后可以直接使用：
+全局安装后可以使用：
 ```bash
 thinking-words wuxia
 thinking-words list
 ```
+
+**安装后自动提示：** 运行 `npm install` 后会自动显示安装指南
 
 ## 使用方式
 

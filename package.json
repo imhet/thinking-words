@@ -1,12 +1,15 @@
 {
   "name": "thinking-words",
   "version": "1.0.0",
-  "description": "切换 Claude Code 的思考词组",
+  "description": "切换 Claude Code 的思考词组（spinner verbs）",
+  "license": "MIT",
   "type": "module",
-  "main": "index.mjs",
+  "bin": {
+    "thinking-words": "./index.mjs"
+  },
   "scripts": {
     "start": "node index.mjs",
-    "test": "echo \"Tests not implemented yet\""
+    "postinstall": "node scripts/postinstall.js"
   },
   "keywords": [
     "claude-code",
@@ -14,9 +17,20 @@
     "spinner",
     "thinking-words"
   ],
-  "author": "",
-  "license": "MIT",
   "engines": {
     "node": ">=18"
-  }
+  },
+  "files": [
+    "index.mjs",
+    "src/",
+    "SKILL.md"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/imhet/thinking-words.git"
+  },
+  "bugs": {
+    "url": "https://github.com/imhet/thinking-words/issues"
+  },
+  "homepage": "https://github.com/imhet/thinking-words#readme"
 }
